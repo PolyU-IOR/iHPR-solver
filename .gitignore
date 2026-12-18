@@ -1,0 +1,52 @@
+# Local builds and Python environments
+/solver/cconv/gpu/
+/solver/cconv/qp/
+/solver/hpr_lp/build/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.o
+*.a
+*.so
+*.stackdump
+
+# Local models, experiment records and generated outputs
+/data/
+/datasets/
+/experiments/
+/validation*/
+/output/
+/tmp/
+*.mps
+*.qps
+*.cbf
+# Small synthetic inputs used by make check
+!/solver/tests/fixtures/cbf/*.cbf
+!/solver/tests/fixtures/mps/*.mps
+*.point
+*.xp
+*.receipt
+*.sol
+*.log
+*.jsonl
+*.pending
+*.zip
+*.tgz
+
+# Machine settings
+.env
+.env.*
+*.key
+*.pem
+.vscode/
+.idea/
+.DS_Store
+
+# Build outside the source tree or under one of these output directories.
+/build/
+/solver/build/
+/solver/cconv/
+# Keep local experiment and agent files out of the solver repository.
+/.agents/
+/workflow/

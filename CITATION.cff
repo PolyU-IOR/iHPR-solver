@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use iHPR in your research."
+title: "iHPR — Optimizing the Optimizer"
+type: software
+authors:
+  - name: "iHPR contributors"
+version: "0.09"
+repository-code: "https://github.com/PolyU-IOR/iHPR-solver"
+license: MIT

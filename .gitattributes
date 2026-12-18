@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Keep the SHA-256 manifest valid on all platforms.
+solver/** -text

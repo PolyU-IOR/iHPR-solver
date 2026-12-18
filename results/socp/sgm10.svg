@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="326" viewBox="0 0 1120 326" role="img" aria-labelledby="title desc">
+  <title id="title">iHPR vs. HPR-SOCP-C v0.1.0 on CBLIB72</title>
+  <desc id="desc">Wall-time SGM10 was 14.6945 s for HPR-SOCP-C and 1.8807 s for iHPR, a ratio of 7.81× on CBLIB72. Both solvers reported 71 optima. iHPR also verified one dual-infeasibility certificate where HPR-SOCP-C timed out.</desc>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="0" y="0" width="1120" height="326" fill="#fff" rx="0" />
+    <rect x="0" y="0" width="1120" height="109" fill="#0e233b" rx="0" />
+    <rect x="0" y="0" width="7" height="109" fill="#2acab1" rx="0" />
+    <text x="32" y="47" fill="#fff" font-size="28" text-anchor="start" font-weight="700">SGM10 speedup over HPR-SOCP-C</text>
+    <text x="33" y="81" fill="#c8d8e9" font-size="18" text-anchor="start" font-weight="400">NVIDIA H100 PCIe · Conic Benchmark Library · 72 SOCPs</text>
+    <text x="532" y="43" fill="#fff" font-size="18" text-anchor="start" font-weight="700">HPR-SOCP-C</text>
+    <rect x="666" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="670" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="674" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="678" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="682" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="686" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="690" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="694" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="698" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="702" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="706" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="710" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="714" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="718" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="722" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="726" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="730" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="734" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="738" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="742" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="746" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="750" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="754" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="758" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="762" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="766" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="770" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="774" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="778" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="782" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="786" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="790" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="794" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="798" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="802" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="806" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="810" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="814" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="818" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="822" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="826" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="830" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="834" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="838" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="842" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="846" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="850" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="854" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="858" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="862" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="866" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="870" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="874" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="878" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="882" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="886" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="890" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="894" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="898" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="902" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="906" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="910" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="914" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="918" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="922" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="926" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="930" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="934" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="938" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="942" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="946" y="27" width="3" height="17" fill="#aac5e6" rx="0.5" />
+    <rect x="950" y="27" width="3" height="17" fill="#526b85" rx="0.5" />
+    <text x="1088" y="43" fill="#fff" font-size="19" text-anchor="end" font-weight="700">71/72 optimal</text>
+    <text x="532" y="82" fill="#fff" font-size="18" text-anchor="start" font-weight="700">iHPR</text>
+    <rect x="666" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="670" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="674" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="678" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="682" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="686" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="690" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="694" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="698" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="702" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="706" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="710" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="714" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="718" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="722" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="726" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="730" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="734" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="738" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="742" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="746" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="750" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="754" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="758" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="762" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="766" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="770" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="774" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="778" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="782" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="786" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="790" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="794" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="798" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="802" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="806" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="810" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="814" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="818" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="822" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="826" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="830" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="834" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="838" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="842" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="846" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="850" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="854" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="858" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="862" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="866" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="870" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="874" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="878" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="882" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="886" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="890" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="894" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="898" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="902" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="906" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="910" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="914" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="918" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="922" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="926" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="930" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="934" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="938" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="942" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="946" y="66" width="3" height="17" fill="#43dabc" rx="0.5" />
+    <rect x="950" y="66" width="3" height="17" fill="#ffd078" rx="0.5" />
+    <text x="1088" y="82" fill="#fff" font-size="19" text-anchor="end" font-weight="700">72/72 verified</text>
+    <text x="30" y="148" fill="#4c6077" font-size="19" text-anchor="start" font-weight="700">Problem set</text>
+    <text x="287" y="148" fill="#4c6077" font-size="19" text-anchor="middle" font-weight="700">HPR-SOCP-C (s)</text>
+    <text x="429" y="148" fill="#4c6077" font-size="19" text-anchor="middle" font-weight="700">iHPR (s)</text>
+    <text x="512" y="148" fill="#4c6077" font-size="19" text-anchor="start" font-weight="700">HPR-SOCP-C SGM10 / iHPR SGM10</text>
+    <text x="1090" y="148" fill="#4c6077" font-size="18" text-anchor="end" font-weight="400">Higher is faster</text>
+    <rect x="1" y="169" width="1118" height="62" fill="#eef5fc" rx="0" />
+    <rect x="1" y="169" width="6" height="62" fill="#3559c8" rx="0" />
+    <path d="M0 169 H1120 M20 231 H1100" stroke="#d5dfe8" />
+    <path d="M512.0 169 V231" stroke="#b3c4d6" />
+    <text x="512.0" y="259" fill="#4c6077" font-size="18" text-anchor="middle" font-weight="400">0×</text>
+    <path d="M635.0 169 V231" stroke="#d8e1eb" />
+    <text x="635.0" y="259" fill="#4c6077" font-size="18" text-anchor="middle" font-weight="400">2×</text>
+    <path d="M758.0 169 V231" stroke="#d8e1eb" />
+    <text x="758.0" y="259" fill="#4c6077" font-size="18" text-anchor="middle" font-weight="400">4×</text>
+    <path d="M881.0 169 V231" stroke="#d8e1eb" />
+    <text x="881.0" y="259" fill="#4c6077" font-size="18" text-anchor="middle" font-weight="400">6×</text>
+    <path d="M1004.0 169 V231" stroke="#d8e1eb" />
+    <text x="1004.0" y="259" fill="#4c6077" font-size="18" text-anchor="middle" font-weight="400">8×</text>
+    <text x="29" y="208" fill="#122941" font-size="21" text-anchor="start" font-weight="700">CBLIB72</text>
+    <text x="287" y="208" fill="#122941" font-size="23" text-anchor="middle" font-weight="700">14.6945</text>
+    <text x="429" y="208" fill="#254bb5" font-size="23" text-anchor="middle" font-weight="700">1.8807</text>
+    <rect x="512" y="188" width="480.526" height="24" fill="#3559c8" rx="3" />
+    <text x="1003.526" y="208" fill="#254bb5" font-size="22" text-anchor="start" font-weight="700">7.81×</text>
+    <rect x="1" y="274" width="1118" height="51" fill="#f1f5f9" rx="0" />
+    <text x="30" y="306" fill="#4c6077" font-size="19" text-anchor="start" font-weight="400">HPR-SOCP-C v0.1.0   ·   Tolerance 10⁻⁶   ·   10 s shift   ·   1,000 s per timeout</text>
+    <path d="M0.5 109 V325.5 H1119.5 V109" fill="none" stroke="#d5dfe8" />
+  </g>
+</svg>

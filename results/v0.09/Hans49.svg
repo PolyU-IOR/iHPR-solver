@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="326" viewBox="0 0 1120 326" role="img" aria-labelledby="title description">
+<title id="title">iHPR versus HPR-LP-C v0.1.4 on Hans49</title>
+<desc id="description">Hans49 on NVIDIA H100 PCIe. The archived HPR-LP-C v0.1.4 SGM10 was 5.215879 s and iHPR v0.09 recorded 0.943317 s, a ratio of 5.53×.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1120" height="326" rx="0" fill="#ffffff"/>
+<rect x="0" y="0" width="1120" height="109" rx="0" fill="#0e233b"/>
+<rect x="0" y="0" width="7" height="109" rx="0" fill="#2acab1"/>
+<text x="32" y="47" text-anchor="start" font-size="30" font-weight="700" fill="#ffffff">SGM10 speedup over HPR-LP-C</text>
+<text x="33" y="81" text-anchor="start" font-size="18" font-weight="400" fill="#c8d8e9">NVIDIA H100 PCIe · Hans Mittelmann’s 49 public LPs</text>
+<text x="548" y="43" text-anchor="start" font-size="19" font-weight="700" fill="#ffffff">HPR-LP-C</text>
+<rect x="666" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="672" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="678" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="684" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="690" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="696" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="702" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="708" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="714" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="720" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="726" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="732" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="738" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="744" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="750" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="756" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="762" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="768" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="774" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="780" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="786" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="792" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="798" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="804" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="810" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="816" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="822" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="828" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="834" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="840" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="846" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="852" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="858" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="864" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="870" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="876" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="882" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="888" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="894" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="900" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="906" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="912" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="918" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="924" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="930" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="936" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="942" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="948" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<rect x="954" y="27" width="4.5" height="17" rx="1" fill="#aac5e6"/>
+<text x="1088" y="43" text-anchor="end" font-size="19" font-weight="700" fill="#ffffff">49/49 solved</text>
+<text x="548" y="82" text-anchor="start" font-size="19" font-weight="700" fill="#ffffff">iHPR</text>
+<rect x="666" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="672" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="678" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="684" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="690" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="696" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="702" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="708" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="714" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="720" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="726" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="732" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="738" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="744" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="750" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="756" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="762" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="768" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="774" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="780" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="786" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="792" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="798" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="804" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="810" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="816" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="822" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="828" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="834" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="840" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="846" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="852" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="858" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="864" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="870" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="876" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="882" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="888" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="894" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="900" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="906" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="912" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="918" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="924" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="930" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="936" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="942" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="948" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<rect x="954" y="66" width="4.5" height="17" rx="1" fill="#43dabc"/>
+<text x="1088" y="82" text-anchor="end" font-size="19" font-weight="700" fill="#ffffff">49/49 solved</text>
+<text x="30" y="148" text-anchor="start" font-size="19" font-weight="700" fill="#4c6077">Problem set</text>
+<text x="287" y="148" text-anchor="middle" font-size="19" font-weight="700" fill="#4c6077">HPR-LP-C (s)</text>
+<text x="429" y="148" text-anchor="middle" font-size="19" font-weight="700" fill="#4c6077">iHPR (s)</text>
+<text x="512" y="148" text-anchor="start" font-size="19" font-weight="700" fill="#4c6077">HPR-LP-C SGM10 / iHPR SGM10</text>
+<text x="1090" y="148" text-anchor="end" font-size="18" font-weight="400" fill="#4c6077">Higher is faster</text>
+<rect x="1" y="169" width="1118" height="62" rx="0" fill="#eef5fc"/>
+<rect x="1" y="169" width="6" height="62" rx="0" fill="#3559c8"/>
+<path d="M0 169 H1120 M20 231 H1100" stroke="#d5dfe8"/>
+<path d="M512.0 169 V231" stroke="#b3c4d6"/>
+<text x="512.0" y="259" text-anchor="middle" font-size="18" font-weight="400" fill="#4c6077">0×</text>
+<path d="M594.0 169 V231" stroke="#d8e1eb"/>
+<text x="594.0" y="259" text-anchor="middle" font-size="18" font-weight="400" fill="#4c6077">2×</text>
+<path d="M676.0 169 V231" stroke="#d8e1eb"/>
+<text x="676.0" y="259" text-anchor="middle" font-size="18" font-weight="400" fill="#4c6077">4×</text>
+<path d="M758.0 169 V231" stroke="#d8e1eb"/>
+<text x="758.0" y="259" text-anchor="middle" font-size="18" font-weight="400" fill="#4c6077">6×</text>
+<path d="M840.0 169 V231" stroke="#d8e1eb"/>
+<text x="840.0" y="259" text-anchor="middle" font-size="18" font-weight="400" fill="#4c6077">8×</text>
+<path d="M922.0 169 V231" stroke="#d8e1eb"/>
+<text x="922.0" y="259" text-anchor="middle" font-size="18" font-weight="400" fill="#4c6077">10×</text>
+<path d="M1004.0 169 V231" stroke="#d8e1eb"/>
+<text x="1004.0" y="259" text-anchor="middle" font-size="18" font-weight="400" fill="#4c6077">12×</text>
+<text x="29" y="208" text-anchor="start" font-size="21" font-weight="700" fill="#122941">Hans49</text>
+<text x="287" y="208" text-anchor="middle" font-size="23" font-weight="700" fill="#122941">5.215879</text>
+<text x="429" y="208" text-anchor="middle" font-size="23" font-weight="700" fill="#254bb5">0.943317</text>
+<rect x="512" y="188" width="226.701" height="24" rx="3" fill="#3559c8"/>
+<text x="749.701" y="208" text-anchor="start" font-size="22" font-weight="700" fill="#254bb5">5.53×</text>
+<rect x="1" y="274" width="1118" height="51" rx="0" fill="#f1f5f9"/>
+<text x="30" y="306" text-anchor="start" font-size="19" font-weight="400" fill="#4c6077">HPR-LP-C v0.1.4   ·   Tolerance 10⁻⁶   ·   10 s shift   ·   1,000 s per timeout</text>
+<path d="M0.5 109 V325.5 H1119.5 V109" fill="none" stroke="#d5dfe8"/>
+</g>
+</svg>
