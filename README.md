@@ -122,7 +122,7 @@ The expected objectives are −2 and 9. Check for `OPTIMAL` and a passing replay
 
 Please cite [iHPR v0.09](CITATION.cff) when reporting results with this version. The [MIT license](LICENSE) covers iHPR. The LP engine and bundled dependencies retain their [notices and license terms](solver/third_party/README.md).
 
-## Ten research questions for self-evolving optimization solvers
+## Further Research Directions
 
 Our goal is a solver that delivers accurate, independently verifiable results on unfamiliar problems with minimal computational resources. It should scale to larger problems, adapt its strategy during a solve, and improve across generations by learning from experience.
 
