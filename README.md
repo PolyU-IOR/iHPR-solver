@@ -52,6 +52,10 @@ On `2013i_wbNRL`, HPR-SOCP-C timed out. iHPR returned a verified certificate of 
 
 [Timings and checks by problem](results/socp/comparison.csv) · [Summary CSV](results/socp/summary.csv) · [Method and verification](results/socp/README.md)
 
+### Benchmark Scope and Generalization
+
+> The current benchmark suite comprises 416 optimization problems across four datasets. All instances have been previously evaluated during solver development or validation. The reported results characterize performance on established benchmarks. Evaluating generalization to entirely unseen problems and problem families remains an important direction for future research.
+
 ## Optimization model
 
 We consider the convex composite quadratic programming problem
