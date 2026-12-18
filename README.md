@@ -130,32 +130,52 @@ Six capabilities guide our research on [recursive self-improvement (RSI)](docs/R
 
 ### I. Generality
 
-1. **Mathematical structure discovery and generalization.** How can AI discover underlying mathematical structures shared across different optimization problems?
+**1. Mathematical Structure Discovery and Generalization**
+
+How can AI discover underlying mathematical structures shared across different optimization problems? The fundamental challenge is to develop transferable solution methods that generalize across formulations, applications, and previously unseen problem families.
 
 ### II. Efficiency
 
-2. **Algorithmic innovation and computational complexity.** How can AI discover fundamentally more efficient optimization algorithms?
+**2. Algorithmic Innovation and Computational Complexity**
 
-3. **Algorithm–hardware co-design.** How should optimization algorithms be fundamentally redesigned to exploit modern computing architectures?
+How can AI discover fundamentally more efficient optimization algorithms? Integrating algorithmic discovery with mathematical reasoning and complexity theory could advance our understanding of the limits of computational efficiency.
+
+**3. Algorithm–Hardware Co-Design**
+
+How should optimization algorithms be fundamentally redesigned to exploit modern computing architectures? Jointly advancing mathematical algorithms and GPU computation offers opportunities for breakthroughs in computational efficiency.
 
 ### III. Reliability
 
-4. **Numerical stability and accuracy.** How can optimization algorithms maintain numerical accuracy under ill-conditioning, mathematical transformations, and finite-precision computation?
+**4. Numerical Stability and Accuracy**
 
-5. **Mathematical verification and certification.** How can AI-generated algorithms and computational results be independently verified?
+How can optimization algorithms maintain numerical accuracy under ill-conditioning, mathematical transformations, and finite-precision computation? Understanding and controlling numerical errors throughout the solution process is essential for reliable solver development.
+
+**5. Mathematical Verification and Certification**
+
+How can AI-generated algorithms and computational results be independently verified? Developing rigorous mathematical guarantees and reliable certification mechanisms is fundamental to trustworthy autonomous solver evolution.
 
 ### IV. Scalability
 
-6. **Large-scale and distributed optimization.** How can optimization methods overcome the computational, memory, and communication limitations associated with increasingly large problems?
+**6. Large-Scale and Distributed Optimization**
+
+How can optimization methods overcome the computational, memory, and communication limitations associated with increasingly large problems? New mathematical decompositions and parallel computational paradigms are needed to extend the boundaries of solvable optimization problems.
 
 ### V. Adaptability
 
-7. **Intelligent algorithm design and integration.** How can an intelligent solver autonomously select, combine, and adapt complementary solution methods?
+**7. Intelligent Algorithm Design and Integration**
+
+How can an intelligent solver autonomously select, combine, and adapt complementary solution methods? The challenge is to develop a unified computational architecture that responds effectively to problem characteristics, computational resources, and evolving solution progress.
 
 ### VI. Evolvability
 
-8. **Data, knowledge discovery, and experimental design.** How can AI acquire transferable scientific knowledge from optimization problems, theoretical results, and computational experiments?
+**8. Data, Knowledge Discovery, and Experimental Design**
 
-9. **Autonomous and cumulative solver evolution.** How can an optimization solver continuously expand its capabilities without sacrificing previously acquired performance and reliability?
+How can AI acquire transferable scientific knowledge from optimization problems, theoretical results, and computational experiments? A fundamental challenge is to determine what information to collect, which experiments to conduct, and how to learn from both successes and failures.
 
-10. **Recursive self-improvement of solver development.** Can AI continuously improve its own ability to discover mathematics, develop algorithms, and construct optimization solvers?
+**9. Autonomous and Cumulative Solver Evolution**
+
+How can an optimization solver continuously expand its capabilities without sacrificing previously acquired performance and reliability? This requires mechanisms for autonomous innovation, knowledge accumulation, generalization, and effective evaluation of successive improvements.
+
+**10. Recursive Self-Improvement of Solver Development**
+
+Can AI continuously improve its own ability to discover mathematics, develop algorithms, and construct optimization solvers? The ultimate scientific challenge is to establish whether successive generations can become increasingly effective at improving the process of solver development itself.
