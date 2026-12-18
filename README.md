@@ -121,3 +121,41 @@ The expected objectives are −2 and 9. Check for `OPTIMAL` and a passing replay
 ## Citation and license
 
 Please cite [iHPR v0.09](CITATION.cff) when reporting results with this version. The [MIT license](LICENSE) covers iHPR. The LP engine and bundled dependencies retain their [notices and license terms](solver/third_party/README.md).
+
+## Ten research questions for self-evolving optimization solvers
+
+Our goal is a solver that delivers accurate, independently verifiable results on unfamiliar problems with minimal computational resources. It should scale to larger problems, adapt its strategy during a solve, and improve across generations by learning from experience.
+
+Six capabilities guide our research on [recursive self-improvement (RSI)](docs/RSI.md).
+
+### I. Generality
+
+1. **Mathematical structure discovery and generalization.** How can AI discover underlying mathematical structures shared across different optimization problems?
+
+### II. Efficiency
+
+2. **Algorithmic innovation and computational complexity.** How can AI discover fundamentally more efficient optimization algorithms?
+
+3. **Algorithm–hardware co-design.** How should optimization algorithms be fundamentally redesigned to exploit modern computing architectures?
+
+### III. Reliability
+
+4. **Numerical stability and accuracy.** How can optimization algorithms maintain numerical accuracy under ill-conditioning, mathematical transformations, and finite-precision computation?
+
+5. **Mathematical verification and certification.** How can AI-generated algorithms and computational results be independently verified?
+
+### IV. Scalability
+
+6. **Large-scale and distributed optimization.** How can optimization methods overcome the computational, memory, and communication limitations associated with increasingly large problems?
+
+### V. Adaptability
+
+7. **Intelligent algorithm design and integration.** How can an intelligent solver autonomously select, combine, and adapt complementary solution methods?
+
+### VI. Evolvability
+
+8. **Data, knowledge discovery, and experimental design.** How can AI acquire transferable scientific knowledge from optimization problems, theoretical results, and computational experiments?
+
+9. **Autonomous and cumulative solver evolution.** How can an optimization solver continuously expand its capabilities without sacrificing previously acquired performance and reliability?
+
+10. **Recursive self-improvement of solver development.** Can AI continuously improve its own ability to discover mathematics, develop algorithms, and construct optimization solvers?
